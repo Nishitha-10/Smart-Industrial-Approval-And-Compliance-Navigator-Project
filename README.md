@@ -1,0 +1,1 @@
+# Smart-Industrial-Approval-And-Compliance-Navigator-Project

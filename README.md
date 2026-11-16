@@ -1,4 +1,4 @@
-# EasyPermit – Smart Industrial Approval & Compliance Platform
+# EasyPermit – Smart Industrial Approval & Compliance Project
 ## Project Overview
 
 EasyPermit is a web-based platform designed to streamline industrial approval processes and simplify access to government services. It provides a unified digital platform for businesses to register, submit applications, upload required documents, track department-wise approval statuses, and manage compliance requirements.
